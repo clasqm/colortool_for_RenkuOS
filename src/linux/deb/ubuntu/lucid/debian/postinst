@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+echo "[Desktop Entry]" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Name=colortool" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Comment=Colorspace converter and color chooser" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Exec=/usr/bin/colortool" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Icon=/usr/share/pixmaps/colortool.png" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Terminal=false" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Type=Application" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+echo "Categories=GNOME;GTK;Graphics;" >> `pwd`/debian/colortool/usr/share/colortool/colortool.desktop
+	
+desktop-file-install \
+--add-category="Graphics" \
+--delete-original \
+--dir=/usr/share/applications \
+/usr/share/colortool/colortool.desktop

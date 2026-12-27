@@ -1,0 +1,13 @@
+Source: colortool
+Section: graphics
+Priority: extra
+Maintainer: Tobias Vogel <tobias.vogel@linux.com>
+Build-Depends: debhelper (>= 7), libqt4-dev (>= 4.5.0), g++ (>= 4.1)
+Standards-Version: 3.7.3
+Homepage: http://code.google.com/p/colortool
+
+Package: colortool
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libqt4-core (>= 4.5.0), libqt4-svg (>= 4.5.0)
+Description: colortool is a useful tool for webdesigners/graphic artists.
+     colortool helps converting colors between different color models, choose websafe colors and generates color-charts accordingly. colortool supports RGB-CMYK-HSV-HEX.

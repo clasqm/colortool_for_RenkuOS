@@ -1,0 +1,12 @@
+colortool (1.0-1) unstable; urgency=low
+
+  * Upgraded to stable version 1.0
+
+ -- Tobias Vogel <tobias.vogel@linux.com> Thu, 24 Jun 2010 12:01:06 +0200
+
+colortool (0.99-1) unstable; urgency=low
+
+  * Initial release from current stable svn version
+
+ -- Tobias Vogel <tobias.vogel@linux.com>  Tue, 22 Jun 2010 14:12:41 +0200
+

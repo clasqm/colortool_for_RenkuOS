@@ -1,0 +1,30 @@
+colortool (1.0-1ubuntu1) maverick; urgency=low
+
+  * Upgraded to stable version 1.0
+
+ -- Tobias Vogel <tobias.vogel@linux.com> Thu, 24 Jun 2010 12:01:06 +0200
+
+colortool (0.99-3ubuntu2) maverick; urgency=low
+
+  * Fixed bug in pdf rendering
+  * Fixed bug in UI layout 
+
+ -- Tobias Vogel <tobias.vogel@linux.com>  Mon, 21 Jun 2010 16:05:02 +0200
+
+colortool (0.99-3ubuntu1) maverick; urgency=low
+
+  * Upgraded sources from svn to current stable version
+
+ -- Tobias Vogel <tobias.vogel@linux.com>  Sun, 20 Jun 2010 18:43:27 +0200
+
+colortool (0.99-1ubuntu2) maverick; urgency=low
+
+  * Updated sources to include latest i18n features
+
+ -- Tobias Vogel <tobias.vogel@linux.com>  Sun, 20 Jun 2010 18:36:58 +0200
+
+colortool (0.99-1ubuntu1) maverick; urgency=low
+
+  * Initial release
+
+ -- Tobias Vogel <tobias.vogel@linux.com>  Sat, 19 Jun 2010 21:38:44 +0200

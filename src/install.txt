@@ -1,0 +1,11 @@
+compiling is as easy as
+
+1.  $> lrelease-qt4 colortool.pro
+
+2.  $> qmake-qt4 -config release
+
+3.  $> make
+
+enjoy!
+
+Tobias Vogel, 2010

@@ -1,0 +1,24 @@
+This work was packaged for Debian by:
+
+    Tobias Vogel <tobias.vogel@linux.com> on Sat, 19 Jun 2010 21:38:44 +0200
+
+It was downloaded from http://code.google.com/p/colortool
+
+Upstream Author(s):
+
+    Tobias Vogel <tobias.vogel@linux.com>
+
+Copyright:
+
+    Copyright (C) 2010 Tobias Vogel
+
+License:
+
+    GNU GENERAL PUBLIC LICENSE, Version 2
+
+The Debian packaging is:
+
+    Copyright (C) 2010 Tobias Vogel <tobias.vogel@linux.com>
+
+and is licensed under the GPL version 2, 
+see `/usr/share/common-licenses/GPL-2'.
